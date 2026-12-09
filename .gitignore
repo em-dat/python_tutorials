@@ -2,6 +2,7 @@
 *.xlsx
 *.gpkg
 ne_110m_admin_0_countries/
+data/
 myenv/
 
 # Byte-compiled / optimized / DLL files

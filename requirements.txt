@@ -21,7 +21,6 @@ async-lru==2.4.0
     # via jupyterlab
 attrs==26.1.0
     # via
-    #   fiona
     #   jsonschema
     #   referencing
 babel==2.18.0
@@ -32,7 +31,6 @@ bleach==6.4.0
     # via nbconvert
 certifi==2026.7.22
     # via
-    #   fiona
     #   httpcore
     #   httpx
     #   pyogrio
@@ -44,15 +42,6 @@ cffi==2.1.1
     #   pyzmq
 charset-normalizer==3.5.2
     # via requests
-click==8.5.0
-    # via
-    #   click-plugins
-    #   cligj
-    #   fiona
-click-plugins==1.1.1.2
-    # via fiona
-cligj==0.7.2
-    # via fiona
 colorama==0.4.6 ; sys_platform == 'win32'
     # via ipython
 comm==0.2.3
@@ -75,8 +64,6 @@ executing==2.3.0
     # via stack-data
 fastjsonschema==2.22.2
     # via nbformat
-fiona==1.10.1
-    # via emdat-python-tutorials
 fonttools==4.67.0
     # via matplotlib
 fqdn==1.6.0

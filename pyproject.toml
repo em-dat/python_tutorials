@@ -5,7 +5,6 @@ description = "Python tutorials for the EM-DAT international disaster database"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "fiona>=1.10",
     "geopandas>=1.1",
     "matplotlib>=3.10",
     "mistralai>=3.2",
