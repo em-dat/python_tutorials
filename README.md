@@ -20,7 +20,7 @@ uv run jupyter notebook
 
 To delete the environment, delete the `.venv` folder.
 
-Tutorial 3 also needs a Mistral API key in the `MISTRAL_API_KEY` environment variable. You can write it in a `.env` file, which git ignores, as `MISTRAL_API_KEY=your-key`, and start the server with:
+Tutorial 3 also needs a Mistral API key on a paid subscription, in the `MISTRAL_API_KEY` environment variable. You can write it in a `.env` file, which git ignores, as `MISTRAL_API_KEY=your-key`, and start the server with:
 
 ```bash
 uv run --env-file .env jupyter notebook
