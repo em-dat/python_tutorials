@@ -4,7 +4,7 @@
 - [EM-DAT Python Tutorial 2: Making Maps](./python_tutorial_2_making_maps.ipynb)
 - [EM-DAT Python Tutorial 3: Augmenting EM-DAT Data with AI Agents and Web Search](./python_tutorial_3_augmenting_data_with_ai_agents.ipynb)
 
-**Note:** The Tutorials are also available on the [EM-DAT Documentation Website](https://doc.emdat.be/docs/additional-resources-and-tutorials/)
+>**Note:** Additional resources are available on the [EM-DAT Documentation Website](https://doc.emdat.be/docs/additional-resources-and-tutorials/).
 
 ## Setting up
 
